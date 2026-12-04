@@ -1,0 +1,8 @@
+name: second workflow for jobs
+on: push
+jobs:
+    second-job:
+        runs-on: ubuntu-latest
+        steps:
+        -   name: Running 2nd job
+            run: echo "Trying to check the sequences of workflow running on git push."
