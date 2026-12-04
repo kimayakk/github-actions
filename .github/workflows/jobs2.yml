@@ -1,5 +1,9 @@
 name: second workflow for jobs
-on: push
+on: 
+    workflow_run:
+        workflows: [Jobs Test]
+        types:
+            - completed
 jobs:
     second-job:
         runs-on: ubuntu-latest
